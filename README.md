@@ -1,5 +1,7 @@
 # PHILIPERICSSON.COM
 
+Every page now redirects to [friform.nyc](https://friform.nyc/). The personal site as it was is on the `personal-site` branch. To bring it back, copy its HTML files to `main`.
+
 ## Version Format
 ```
 MAJOR.MINOR.PATCH (X.Y.Z)
